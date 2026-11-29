@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "horloge")(type "KiCad")(uri "${KIPRJMOD}/horloge.pretty")(options "")(descr "Empreintes du projet horloge"))
+)

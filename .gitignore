@@ -1,0 +1,33 @@
+# --- KiCad : fichiers locaux, caches et sauvegardes automatiques
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+*-backups/
+_autosave-*
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+.history/
+DRC.rpt
+drc.rpt
+
+# --- Gerbers décompressés (les .zip prêts pour JLCPCB restent dans le dépôt)
+carte_mere_iv6_v2/v3_avec_potentiometre/gerbers/
+porte_tube_iv6/gbr/
+
+# --- Sauvegardes et anciennes versions de la carte mère
+carte_mere_iv6_v2/v3_avec_potentiometre/sauvegarde_*/
+carte_mere_iv6_v2/v1_sans_potentiometre/
+carte_mere_iv6_v2/v2_avec_potentiometre/
+carte_mere_iv6_v2/rendus/
+carte_mere_iv6_v2/firmware/horloge_esp01s/
+
+# --- Doublons et fichiers de travail
+porte_tubes_4/
+porte_tube_iv6/Claude outputs/
+
+# --- Système
+Thumbs.db
+desktop.ini
+.DS_Store

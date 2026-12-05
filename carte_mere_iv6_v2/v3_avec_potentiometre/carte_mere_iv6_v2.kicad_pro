@@ -615,7 +615,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "carte_mere_iv6_v2.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
